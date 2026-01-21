@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Yoga Overview</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f8ff;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #6a0dad;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .section-title {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #4B0082;
+        }
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+        .reminder {
+            background-color: #e0ffe0;
+            padding: 10px;
+            border-left: 4px solid #32cd32;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+        .tip {
+            background-color: #f0f8ff;
+            padding: 10px;
+            border-left: 4px solid #4682b4;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Overview</h2>
+
+        <div class="section">
+            <div class="section-title">Recommended Poses for {{ fitness_level }}</div>
+            <ul>
+                {% for pose in recommended_poses %}
+                    <li>{{ pose }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Reminders</div>
+            <div class="reminder">💧 Stay hydrated! Drink water before and after your session.</div>
+            <div class="reminder">🕒 Practice for at least 20 minutes to build consistency.</div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Yoga Tips</div>
+            <div class="tip">🌿 Breathe deeply during each pose to enhance flexibility and focus.</div>
+            <div class="tip">🧘‍♀️ Begin your session with simple stretches and end with meditation.</div>
+        </div>
+    </div>
+</body>
+</html>

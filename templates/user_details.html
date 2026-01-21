@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Details</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: 
+                linear-gradient(rgba(238, 130, 238, 0.6), rgba(238, 130, 238, 0.6)),
+                url('../static/yogs.jpg') no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .form-container {
+            background-color: rgba(255, 255, 255, 0.85);
+            padding: 30px 50px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px #555;
+            text-align: center;
+        }
+
+        input[type="text"],
+        input[type="number"] {
+            width: 200px;
+            padding: 5px;
+            margin: 5px 0;
+        }
+
+        input[type="submit"] {
+            padding: 10px 20px;
+            background-color: violet;
+            border: none;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Enter Your Details</h2>
+        <form action="/start_yoga" method="post">
+            Name: <input type="text" name="name" required><br><br>
+            Age: <input type="number" name="age" required><br><br>
+            Gender:
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"> Female<br><br>
+            Height (cm): <input type="number" name="height" required><br><br>
+            Weight (kg): <input type="number" name="weight" required><br><br>
+            Fitness Level:
+            <input type="radio" name="fitness" value="Beginner" required> Beginner
+            <input type="radio" name="fitness" value="Intermediate"> Intermediate
+            <input type="radio" name="fitness" value="Advanced"> Advanced<br><br>
+            <input type="submit" value="Start Yoga">
+        </form>
+    </div>
+</body>
+</html>
